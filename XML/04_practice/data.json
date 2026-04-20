@@ -1,0 +1,32 @@
+[
+    {
+        "_id": 1,
+        "name": "John Doe",
+        "email": "johndoe@example.com",
+        "phone": "8541236975"
+    },
+    {
+        "_id": 2,
+        "name": "Mohak Man",
+        "email": "mohakman@example.com",
+        "phone": "9563124578"
+    },
+    {
+        "_id": 3,
+        "name": "Sydny swinny",
+        "email": "sydnyswinny@example.com",
+        "phone": "9753126485"
+    },
+    {
+        "_id": 4,
+        "name": "Lana Roads",
+        "email": "lanaroads@example.com",
+        "phone": "7589361452"
+    },
+    {
+        "_id": 5,
+        "name": "Travis Scoot",
+        "email": "travisscoot@example.com",
+        "phone": "7854123698"
+    }
+]

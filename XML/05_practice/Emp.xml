@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<employees>
+    <emp>
+        <empno>E-101</empno>
+        <name>Akash</name>
+        <age>30</age>
+        <des>Manager</des>
+        <dept>Finance</dept>
+        <sal>45000</sal>
+    </emp>
+
+    <emp>
+        <empno>E-102</empno>
+        <name>Ritesh</name>
+        <age>28</age>
+        <des>Accountant</des>
+        <dept>Finance</dept>
+    </emp>
+
+    <emp>
+        <empno>E-103</empno>
+        <name>Isha</name>
+        <age>25</age>
+        <des>Manager</des>
+        <dept>HR</dept>
+    </emp>
+
+    <emp>
+        <empno>E-104</empno>
+        <name>Vinay</name>
+        <age>29</age>
+        <des>Senior Accountant</des>
+        <dept>Admin</dept>
+        <sal>35000</sal>
+    </emp>
+</employees>
