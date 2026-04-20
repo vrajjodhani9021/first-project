@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student XML Data</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 90%;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Student Details</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>English</th>
+            <th>Math</th>
+            <th>Physics</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script>
+fetch("stud.xml")
+    .then(response => response.text())
+    .then(data => {
+
+        const parser = new DOMParser();
+        const xml = parser.parseFromString(data, "text/xml");
+
+        const students = xml.getElementsByTagName("stud");
+        let output = "";
+
+        for(let i = 0; i < students.length; i++) {
+
+            const id = students[i].getElementsByTagName("id")[0].textContent;
+            const name = students[i].getElementsByTagName("name")[0].textContent;
+
+            const eng = parseInt(students[i].getElementsByTagName("eng")[0].textContent);
+            const math = parseInt(students[i].getElementsByTagName("math")[0].textContent);
+            const phy = parseInt(students[i].getElementsByTagName("phy")[0].textContent);
+
+            const total = eng + math + phy;
+
+            output += `
+                <tr>
+                    <td>${id}</td>
+                    <td>${name}</td>
+                    <td>${eng}</td>
+                    <td>${math}</td>
+                    <td>${phy}</td>
+                    <td>${total}</td>
+                </tr>
+            `;
+        }
+
+        document.getElementById("tableBody").innerHTML = output;
+    });
+</script>
+
+</body>
+</html>
